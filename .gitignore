@@ -42,3 +42,7 @@ env/
 # Temporary files
 *.tmp
 .temp/
+
+# Database (keep schema, ignore db file)
+database/*.db
+database/*.db-journal
