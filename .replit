@@ -1,0 +1,24 @@
+# Replit Configuration for Gamify Project
+
+# The command that runs when you press the "Run" button
+run = "echo 'Welcome to Gamify! Update the run command in .replit to start your app'"
+
+# The default language (update based on your project)
+language = "nodejs-18"
+
+# Enable audio support
+[audio]
+enable = true
+
+# Nix configuration for dependencies
+[nix]
+channel = "stable-22_11"
+
+# Environment variables
+[env]
+# Add your environment variables here
+
+# Deployment configuration
+[deployment]
+run = ["sh", "-c", "echo 'Configure deployment command here'"]
+deploymentTarget = "cloudrun"
